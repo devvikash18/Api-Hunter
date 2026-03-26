@@ -1,0 +1,88 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "director": "Christopher Nolan",
+      "year": 2010,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": 2,
+      "title": "The Dark Knight",
+      "director": "Christopher Nolan",
+      "year": 2008,
+      "genre": "Action"
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": 4,
+      "title": "3 Idiots",
+      "director": "Rajkumar Hirani",
+      "year": 2009,
+      "genre": "Comedy/Drama"
+    },
+    {
+      "id": 5,
+      "title": "Dangal",
+      "director": "Nitesh Tiwari",
+      "year": 2016,
+      "genre": "Biography/Drama"
+    },
+    {
+      "id": 6,
+      "title": "Zindagi Na Milegi Dobara",
+      "director": "Zoya Akhtar",
+      "year": 2011,
+      "genre": "Adventure/Drama"
+    },
+    {
+      "id": 7,
+      "title": "Avengers: Endgame",
+      "director": "Anthony Russo, Joe Russo",
+      "year": 2019,
+      "genre": "Action/Sci-Fi"
+    },
+    {
+      "id": 8,
+      "title": "Titanic",
+      "director": "James Cameron",
+      "year": 1997,
+      "genre": "Romance/Drama"
+    },
+    {
+      "id": 9,
+      "title": "Joker",
+      "director": "Todd Phillips",
+      "year": 2019,
+      "genre": "Crime/Drama"
+    },
+    {
+      "id": 10,
+      "title": "Bahubali: The Beginning",
+      "director": "S. S. Rajamouli",
+      "year": 2015,
+      "genre": "Action/Drama"
+    },
+    {
+      "id": 11,
+      "title": "Phir Hera Pheri",
+      "director": "Neeraj Vora",
+      "year": 2006,
+      "genre": "Comedy"
+    },
+    {
+      "id": 12,
+      "title": "Rockstar",
+      "director": "Imtiaz Ali",
+      "year": 2011,
+      "genre": "Romance/Drama"
+    }
+  ]
+}
